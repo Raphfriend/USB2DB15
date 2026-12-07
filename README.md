@@ -3,13 +3,14 @@
 
 A simple ATmega328P-based USB-to-DB15 adapter designed for use with a Supergun or Neo Geo system.
 
+**Official Store:** [Buy USB2DB15 on Ko-fi](https://ko-fi.com/s/b6c3d01043)
 
 <p align="center">
   <img width="680" src="https://i.imgur.com/wUzNxtB.png">
  <br>
   <b>USB2DB15 with a Sega Astro City Mini Arcade Stick</b><br>
 <br>
-	</p>  	
+</p>	
 
 ### 1. Features:
 
